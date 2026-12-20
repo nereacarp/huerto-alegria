@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce el plano del huerto de la residencia y las plantas que puedes apadrinar.">
+    <title>Huerto Alegría</title>
+    <link rel="icon" href="imagenes/icono.svg" type="image/svg+xml">
+</head>
+
+<body>
+
+    <header>
+        <!-- logo (provisional texto) -->
+        <p><strong>Huerto Alegría</strong></p>
+
+        <!-- menú de navegación -->
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="huerto.html">El huerto</a>
+            <a href="aporta.html">Aporta</a>
+            <a href="como-funciona.html">Cómo funciona</a>
+        </nav>
+
+        <!-- título principal -->
+        <h1>El huerto</h1>
+        <p>Cuatro bancales donde los mayores siembran, riegan y recogen cada temporada. Pulsa en un bancal del plano para ver qué crece en él.</p>
+    </header>
+
+    <main>
+        <!-- sección del plano -->
+        <section id="plano">
+            <h2>Plano del huerto</h2>
+            <figure>
+                <img src="imagenes/plano-huerto.svg" alt="Plano del huerto con cuatro bancales: tomates, lechugas, aromáticas y fresas" width="800" height="500" usemap="#bancales">
+                <figcaption>Plano del huerto de la residencia</figcaption>
+            </figure>
+            <map name="bancales">
+                <area shape="rect" coords="40,40,360,220" href="#tomate" alt="Bancal 1: tomates">
+                <area shape="rect" coords="440,40,760,220" href="#lechuga" alt="Bancal 2: lechugas">
+                <area shape="rect" coords="40,280,360,460" href="#albahaca" alt="Bancal 3: aromáticas">
+                <area shape="rect" coords="440,280,760,460" href="#fresa" alt="Bancal 4: fresas">
+            </map>
+
+            <!-- leyenda del plano -->
+            <aside>
+                <h3>Los bancales</h3>
+                <ul>
+                    <li><a href="#tomate">Bancal 1: tomates</a></li>
+                    <li><a href="#lechuga">Bancal 2: lechugas</a></li>
+                    <li><a href="#albahaca">Bancal 3: aromáticas</a></li>
+                    <li><a href="#fresa">Bancal 4: fresas</a></li>
+                </ul>
+            </aside>
+        </section>
+
+        <!-- sección de plantas para apadrinar -->
+        <section id="plantas">
+            <h2>Plantas para apadrinar</h2>
+            <p>Ahora mismo estas son las cuatro plantas que puedes apadrinar. Van variando según lo que vayamos consiguiendo y con el tiempo irá habiendo más.</p>
+
+            <!-- tarjeta de tomate -->
+            <article id="tomate">
+                <img src="imagenes/planta-tomates.jpg" alt="Rama de tomates rojos maduros" width="400" height="400">
+                <h3>Tomate cherry</h3>
+                <p>Crece en el bancal 1 y es la estrella del verano. Sus tomates pequeños y dulces se recogen uno a uno y llegan perfectos a las cestas.</p>
+                <details>
+                    <summary>5 de 10 plantas apadrinadas: ver quién</summary>
+                    <ul>
+                        <li>Planta de María</li>
+                        <li>Planta de Guille</li>
+                        <li>Planta de Cris</li>
+                        <li>Planta de Álvaro</li>
+                        <li>Planta de Hugo</li>
+                    </ul>
+                </details>
+                <p><a href="aporta.html#apadrinar">Apadrinar</a></p>
+            </article>
+
+            <!-- tarjeta de lechuga -->
+            <article id="lechuga">
+                <img src="imagenes/planta-lechugas.jpg" alt="Lechugas de hojas verdes creciendo en un bancal" width="400" height="400">
+                <h3>Lechuga</h3>
+                <p>Crece en el bancal 2. Es fácil de cuidar y da cosecha varias veces al año, así que siempre hay hojas frescas para las cestas.</p>
+                <details>
+                    <summary>3 de 10 plantas apadrinadas: ver quién</summary>
+                    <ul>
+                        <li>Planta de Silvia</li>
+                        <li>Planta de Pablo</li>
+                        <li>Planta de Judith</li>
+                    </ul>
+                </details>
+                <p><a href="aporta.html#apadrinar">Apadrinar</a></p>
+            </article>
+
+            <!-- tarjeta de albahaca -->
+            <article id="albahaca">
+                <img src="imagenes/planta-albahaca.jpg" alt="Planta de albahaca con hojas verdes y lavanda al fondo" width="400" height="400">
+                <h3>Albahaca</h3>
+                <p>Crece en el bancal 3, donde pretendemos que haya en un futuro más plantas aromáticas. Su olor se nota desde la entrada del huerto y alegra los paseos.</p>
+                <details>
+                    <summary>3 de 10 plantas apadrinadas: ver quién</summary>
+                    <ul>
+                        <li>Planta de Quique</li>
+                        <li>Planta de Miguel</li>
+                        <li>Planta de Sofía</li>
+                    </ul>
+                </details>
+                <p><a href="aporta.html#apadrinar">Apadrinar</a></p>
+            </article>
+
+            <!-- tarjeta de fresa -->
+            <article id="fresa">
+                <img src="imagenes/planta-fresas.jpg" alt="Mano sosteniendo dos fresas rojas junto a unas macetas" width="400" height="400">
+                <h3>Fresa</h3>
+                <p>Crece en el bancal 4. Madura en primavera y es una de las favoritas de los mayores, que las prueban directamente de la mata.</p>
+                <details>
+                    <summary>3 de 10 plantas apadrinadas: ver quién</summary>
+                    <ul>
+                        <li>Planta de Alba</li>
+                        <li>Planta de Irene</li>
+                        <li>Planta de Dani</li>
+                    </ul>
+                </details>
+                <p><a href="aporta.html#apadrinar">Apadrinar</a></p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>Huerto Alegría | Proyecto de ejemplo (no es real)</p>
+    </footer>
+</body>
+</html>

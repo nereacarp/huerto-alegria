@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Huerto Alegría: apadrina una planta o dona al huerto de una residencia de mayores.">
+    <title>Inicio</title>
+    <link rel="icon" href="imagenes/icono.svg" type="image/svg+xml">
+</head>
+
+<body>
+
+    <header>
+        <!-- logo (provisional texto) -->
+        <p><strong>Huerto Alegría</strong></p>
+
+        <!-- menú de navegación -->
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="huerto.html">El huerto</a>
+            <a href="aporta.html">Aporta</a>
+            <a href="como-funciona.html">Cómo funciona</a>
+        </nav>
+
+        <!-- título principal -->
+        <h1>Nuestros mayores siembran vida</h1>
+        <p>Los mayores de la residencia cuidan un huerto común y se mantienen activos. Con tu ayuda podrán conseguir herramientas adaptadas para seguir cultivando y compartir la cosecha.</p>
+        <p><a href="aporta.html#apadrinar">Apadrina una planta</a></p>
+        <figure>
+            <img src="imagenes/hero-huerto.avif" alt="Manos unidas sosteniendo una planta" width="600" height="400">
+            <figcaption>Ancianos trabajando en el huerto</figcaption>
+        </figure>
+    </header>
+
+    <main>
+        <!-- sección de recaudación con medidores-->
+        <section id="recaudacion">
+            <h2>Así va la recaudación</h2>
+            <p>
+                <label for="recaudado">2.480€ recaudados de 6.000€</label>
+                <progress id="recaudado" value="2480" max="6000">41 %</progress>
+            </p>
+            <p>
+                <label for="plantas">14 de 40 plantas apadrinadas</label>
+                <meter id="plantas" value="14" min="0" max="40">14 de 40</meter>
+            </p>
+
+            <!-- tarjeta para apadrinar -->
+            <article>
+                <h3>Apadrina una planta</h3>
+                <p>Aportando tan solo 20€ una planta del huerto llevará tu nombre.</p>
+                <p><a href="aporta.html#apadrinar">Apadrinar</a></p>
+            </article>
+
+            <!-- tarjeta para donar -->
+            <article>
+                <h3>Dona lo que quieras</h3>
+                <p>A partir de donaciones de 50€ puedes pedir una cesta de temporada con los productos del huerto cosechados por nuestros mayores.</p>
+                <p><a href="aporta.html#donacion">Donar</a></p>
+            </article>
+
+            <!-- enlace a todas las recompensas -->
+            <p><a href="aporta.html#recompensas">Ver todas las recompensas</a></p>
+        </section>
+
+        <!-- sección de vídeo y cita -->
+        <section id="video-cita">
+            <h2>Un vistazo al huerto</h2>
+            <video controls width="640" height="360" poster="imagenes/poster-video.jpg">
+                <source src="imagenes/huerto.mp4" type="video/mp4">
+                <track src="imagenes/subtitulos-es.vtt" kind="subtitles" srclang="es" label="Español" default>
+                Tu navegador no admite vídeo.
+            </video>
+
+            <aside>
+                <figure>
+                    <img src="imagenes/cita-mayor.jpg" alt="Sandra agachada plantando lechugas" width="450" height="300" loading="lazy">
+                    <figcaption>Sandra, ama de casa toda la vida y siempre le ha gustado cuidar de su jardín.</figcaption>
+                </figure>
+                <blockquote>
+                    <p>Me encanta sentirme útil y estar en contacto con la naturaleza.</p>
+                </blockquote>
+            </aside>
+        </section>
+    </main>
+
+    <footer>
+        <p>Huerto Alegría | Proyecto de ejemplo (no es real)</p>
+    </footer>
+</body>
+</html>

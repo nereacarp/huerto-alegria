@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aporta al huerto de la residencia. Apadrina una planta por 20€, dona lo que quieras y recibe una cesta de temporada si lo deseas.">
+    <title>Aporta</title>
+    <link rel="icon" href="imagenes/icono.svg" type="image/svg+xml">
+</head>
+
+<body>
+
+    <header>
+        <!-- logo (provisional texto) -->
+        <p><strong>Huerto Alegría</strong></p>
+
+        <!-- menú de navegación -->
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="huerto.html">El huerto</a>
+            <a href="aporta.html">Aporta</a>
+            <a href="como-funciona.html">Cómo funciona</a>
+        </nav>
+
+        <!-- título principal -->
+        <h1>Aporta tu granito de arena</h1>
+        <p>Puedes apadrinar una planta, hacer una donación o las dos cosas. Todo en un solo formulario.</p>
+    </header>
+
+    <main>
+        <!-- sección de tabla de recompensas -->
+        <section id="recompensas">
+            <h2>Recompensas</h2>
+            <table>
+                <caption>Recompensas según tu aportación</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Opción</th>
+                        <th scope="col">Cantidad</th>
+                        <th scope="col">Recompensa</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Apadrinar una planta</th>
+                        <td>20€ fijos (a parte)</td>
+                        <td>Una planta del huerto con una etiqueta con tu nombre. Además te vamos informando de cómo va su desarrollo y cosecha</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Cesta pequeña</th>
+                        <td>Más de 50€</td>
+                        <td>Cesta opcional de fruta y verdura de temporada, recogida en la residencia</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Cesta grande</th>
+                        <td>Más de 150€</td>
+                        <td>Cesta opcional más grande con los productos del huerto</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Menos de 50€</th>
+                        <td>La que quieras</td>
+                        <td>Sin recompensa, pero tu aportación sea cual sea nos ayuda a seguir cuidando el huerto</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- sección del formulario -->
+        <section id="formulario">
+            <h2>Haz tu aportación</h2>
+            <form action="#" method="post">
+
+                <!-- datos personales -->
+                <fieldset id="datos">
+                    <legend>Tus datos</legend>
+                    <p>
+                        <label for="nombre">Nombre y apellidos</label>
+                        <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+                    </p>
+                    <p>
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" name="correo" autocomplete="email" required>
+                    </p>
+                    <p>
+                        <label for="telefono">Teléfono (opcional)</label>
+                        <input type="tel" id="telefono" name="telefono" autocomplete="tel" pattern="[0-9]{9}" title="Nueve cifras, sin espacios">
+                    </p>
+                    <p>
+                        <label for="mensaje">Mensaje para los mayores (opcional)</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" maxlength="300"></textarea>
+                    </p>
+                </fieldset>
+
+                <!-- apadrinar una planta -->
+                <fieldset id="apadrinar">
+                    <legend>Apadrinar una planta (20€)</legend>
+                    <p>
+                        <input type="checkbox" id="quiero-apadrinar" name="apadrinar" value="si">
+                        <label for="quiero-apadrinar">Quiero apadrinar una planta</label>
+                    </p>
+                    <p>
+                        <label for="planta">Planta</label>
+                        <select id="planta" name="planta">
+                            <option value="">Elige una planta</option>
+                            <option value="tomate">Tomate cherry</option>
+                            <option value="lechuga">Lechuga</option>
+                            <option value="albahaca">Albahaca</option>
+                            <option value="fresa">Fresa</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="etiqueta">Nombre para la etiqueta</label>
+                        <input type="text" id="etiqueta" name="etiqueta" maxlength="40">
+                    </p>
+                </fieldset>
+
+                <!-- donación -->
+                <fieldset id="donacion">
+                    <legend>Donación</legend>
+                    <p>
+                        <input type="radio" id="donacion-no" name="donacion" value="no" checked>
+                        <label for="donacion-no">No quiero donar</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="donacion-si" name="donacion" value="si">
+                        <label for="donacion-si">Quiero donar</label>
+                    </p>
+                    <p>
+                        <label for="cantidad">Cantidad (€)</label>
+                        <input type="number" id="cantidad" name="cantidad" min="1" max="5000" step="1">
+                    </p>
+                </fieldset>
+
+                <!-- cesta opcional -->
+                <fieldset id="cesta">
+                    <legend>Cesta (opcional)</legend>
+                    <p>
+                        <input type="radio" id="cesta-no" name="cesta" value="no" checked>
+                        <label for="cesta-no">No quiero cesta</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="cesta-pequena" name="cesta" value="pequena">
+                        <label for="cesta-pequena">Cesta pequeña (si donas más de 50€)</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="cesta-grande" name="cesta" value="grande">
+                        <label for="cesta-grande">Cesta grande (si donas más de 150€)</label>
+                    </p>
+                    
+                    <p>Dirección de envío (solo si quieres cesta)</p>
+                    <p>
+                        <label for="calle">Calle y número</label>
+                        <input type="text" id="calle" name="calle" autocomplete="address-line1">
+                    </p>
+                    <p>
+                        <label for="piso">Piso, puerta u otros datos</label>
+                        <input type="text" id="piso" name="piso" autocomplete="address-line2">
+                    </p>
+                    <p>
+                        <label for="codigo-postal">Código postal</label>
+                        <input type="text" id="codigo-postal" name="codigo-postal" autocomplete="postal-code" pattern="[0-9]{5}" title="Cinco cifras">
+                    </p>
+                    <p>
+                        <label for="ciudad">Ciudad</label>
+                        <input type="text" id="ciudad" name="ciudad" autocomplete="address-level2">
+                    </p>
+                    <p>
+                        <label for="provincia">Provincia</label>
+                        <input type="text" id="provincia" name="provincia" autocomplete="address-level1">
+                    </p>
+                </fieldset>
+
+                <!-- privacidad y envío -->
+                <p>
+                    <input type="checkbox" id="privacidad" name="privacidad" value="si" required>
+                    <label for="privacidad">Acepto la política de privacidad</label>
+                </p>
+                <p><button type="submit">Enviar aportación</button></p>
+            </form>
+        </section>
+
+        <!-- aviso sobre el envío de las cestas -->
+        <aside>
+            <h2>Cómo se envían las cestas</h2>
+            <p>Las cestas se envían una vez al mes o cada temporada, según lo que dé el huerto. El dinero se puede enviar desde cualquier sitio.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>Huerto Alegría | Proyecto de ejemplo (no es real)</p>
+    </footer>
+</body>
+</html>
